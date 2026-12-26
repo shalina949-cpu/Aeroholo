@@ -18,7 +18,3 @@ Fly the story / Stop flight, and Still view / Bring to life.
 A stylised, simplified learning aid. Not for flight training or real operations.
 The teaser video is an animated preview, not a recording of the website.
 
-## How to upload
-Upload `index.html` to a static host such as GitHub Pages, Netlify or Cloudflare Pages.
-No build step is needed. Visitors need internet, because the 3D library (three.js r128)
-and the font load from outside. Older phones may run it slowly.
